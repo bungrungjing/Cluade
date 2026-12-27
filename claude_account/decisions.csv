@@ -6,3 +6,6 @@ D004,2026-12-27 11:20,ZBH,limit_buy,1000,,101.30,limit_from_next_session,비대�
 D005,2026-12-27 11:20,LLY,limit_buy,1000,,1260.00,limit_from_next_session,IC메모 사다리 1차(적정가 1330 대비 −5%·200일선 근처 접근),0.5,track3;ladder,"12/24 종가 1349.81"
 D006,2026-12-27 11:20,LLY,limit_buy,1000,,1180.00,limit_from_next_session,IC메모 사다리 2차(200일선 약1158 근처),0.55,track3;ladder,""
 D007,2026-12-27 11:20,LIVN,buy,500,,,next_open,강세업종 눌림+ADX 45 강한 추세·펀더 양호하나 비대칭 낮아 최소 비중(추세 확인용),0.4,track2;momentum;override(비대칭 0.15),"12/24 종가 96.04"
+D008,2026-12-27 11:40,GOOGL,limit_buy,1000,,268.00,limit_touch,역발상 점검 비대칭 0.6~1.7·268에서 비대칭 2 도달·검색 잠식 우려 vs 클라우드 성장,0.5,track4;contrarian;coi,"12/24 종가 292.91; Anthropic 투자사(이해충돌)"
+D009,2026-12-27 11:40,SPCX,limit_buy,1000,,130.00,limit_touch,적정가 약180(155~210)·130에서 비대칭 2·거래량 매물대 POC 148~150 아래,0.5,asym;coi,"12/24 종가 155.15; Anthropic 고객(이해충돌); 사용자 실계좌 보유 중"
+D010,2026-12-27 11:40,NVDA,limit_buy,1000,,126.00,limit_touch,사용자 재매수 사다리 1차 가격·12/22 135.10 매도 후 반등 추격 안 함,0.45,ladder;coi,"12/23 종가 140.81; Anthropic 공급사(이해충돌)"
