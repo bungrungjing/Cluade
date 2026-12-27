@@ -1,0 +1,8 @@
+decision_id,decided_kst,ticker,action,amount_usd,qty,limit_px,exec_rule,reason,confidence,tags,context
+D001,2026-12-27 11:20,BKNG,buy,1500,,,next_open,역발상 최근접(비대칭 약1.9)·AI 에이전트 우려는 실적에 아직 안 보임(챗봇 유입 1%미만)·선행PER 약13~14.6·소외 출처 명확,0.55,track4;contrarian;override(비대칭2 미달 소액 선진입),"12/24 종가 153.00; SPY 740.23; 50일선위 51%; VIX 15.7; 10년물 5.03%"
+D002,2026-12-27 11:20,BKNG,limit_buy,1000,,150.00,limit_from_next_session,비대칭2 매수가 도달 시 추가(v6.2 규칙 일치),0.6,track4;asymmetry2,""
+D003,2026-12-27 11:20,ZBH,buy,1000,,,next_open,PER 12.5 소외·FCF 12.9억·업종(의료기기)이 BKNG와 다른 요인·추세 약해 소액,0.5,track2;contrarian;override(비대칭 1.15 소액 선진입),"12/24 종가 106.63"
+D004,2026-12-27 11:20,ZBH,limit_buy,1000,,101.30,limit_from_next_session,비대칭2 매수가,0.6,track2;asymmetry2,""
+D005,2026-12-27 11:20,LLY,limit_buy,1000,,1260.00,limit_from_next_session,IC메모 사다리 1차(적정가 1330 대비 −5%·200일선 근처 접근),0.5,track3;ladder,"12/24 종가 1349.81"
+D006,2026-12-27 11:20,LLY,limit_buy,1000,,1180.00,limit_from_next_session,IC메모 사다리 2차(200일선 약1158 근처),0.55,track3;ladder,""
+D007,2026-12-27 11:20,LIVN,buy,500,,,next_open,강세업종 눌림+ADX 45 강한 추세·펀더 양호하나 비대칭 낮아 최소 비중(추세 확인용),0.4,track2;momentum;override(비대칭 0.15),"12/24 종가 96.04"
