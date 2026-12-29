@@ -1,1 +1,4 @@
 decision_id,fill_date,ticker,side,qty,px,note
+D001,2026-12-28,BKNG,buy,9.8545,152.215,시가 체결
+D003,2026-12-28,ZBH,buy,9.3773,106.64,시가 체결
+D007,2026-12-28,LIVN,buy,5.198,96.19,시가 체결
